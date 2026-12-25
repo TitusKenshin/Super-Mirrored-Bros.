@@ -8,7 +8,7 @@ All levels are reversed so that Mario has to move left to reach the end.
 - All physics remain the exact same
 
 ## Patching
-You can patch with Marc Robledo's ROM Patcher JS here, just bring your own Super Mario Bros..nes (USA) rom: https://www.romhacking.net/patch/
+You can patch with Marc Robledo's ROM Patcher JS here, just bring your own Super Mario Bros. (PRG0) rom: https://www.romhacking.net/patch/
 
 ## Disclaimer
 Because routines were added that mirrored the rendering and other issues the MMC3 Mapper chip was used to reduce lag as much as possible. Since there are more CPU cycles, there is slightly more lag than vanilla SMB, and the rom size is significantly larger.
